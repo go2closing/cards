@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Eric L. Bronfeld
+N:Bronfeld;Eric;L.;;
+EMAIL;TYPE=INTERNET;TYPE=WORK:eric@ericbronfeld.com
+item1.TEL:(954) 289-3374
+item1.X-ABLabel:Direct
+ORG:Charles Rutenberg Realty Fort Lauderdale
+TITLE:Licensed Florida Attorney | REALTOR®
+item2.URL:www.ericbronfeld.com
+item2.X-ABLabel:
+PHOTO:https://lh3.googleusercontent.com/contacts/AG6tpzEdAbhtPiw4j9ir0VhYmL
+ fz-20sVIX3jCpIx9H_lXKQyPr_BaRF
+CATEGORIES:myContacts
+END:VCARD

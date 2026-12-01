@@ -1,0 +1,24 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Eric L. Bronfeld Esq.
+N:Bronfeld;Eric;L.;;Esq.
+EMAIL;TYPE=INTERNET;TYPE=WORK:eric@bronfeldlaw.com
+item1.TEL:(954) 289-3374
+item1.X-ABLabel:Direct
+item2.TEL:(954) 637-3432
+item2.X-ABLabel:Florida
+item3.TEL:(212) 608-1686
+item3.X-ABLabel:New York
+item4.ADR:;#415;1005 W State Road 84;Fort Lauderdale;FL;33315;US;1005 W Sta
+ te Road 84\n#415\, Fort Lauderdale\, FL 33315\nUS
+item4.X-ABLabel:Florida
+item5.ADR:;Suite 1310;14 Penn Plaza;New York;NY;10122;US;14 Penn Plaza\nSui
+ te 1310\, New York\, NY 10122\nUS
+item5.X-ABLabel:New York
+ORG:Bronfeld & Associates\, P.C.
+TITLE:Attorney at Law
+URL;TYPE=WORK:www.bronfeldlaw.com
+PHOTO:https://lh3.googleusercontent.com/contacts/AG6tpzEC5nieuuHo6mwSo1B3NV
+ Tkj6qlNTzVu6Pa5-5BNMqu4TgI7XRe
+CATEGORIES:myContacts
+END:VCARD

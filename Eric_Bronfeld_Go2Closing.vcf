@@ -1,0 +1,28 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Eric L. Bronfeld Esq.
+N:Bronfeld;Eric ;L. ;;Esq. 
+X-FILE-AS:Go2Closing
+EMAIL;TYPE=INTERNET;TYPE=WORK:eric@go2closing.com
+item1.TEL:(954) 289-3374
+item1.X-ABLabel:Direct
+item2.TEL:(954) 637-3432
+item2.X-ABLabel:FL Main
+item3.TEL:(212) 608-1686
+item3.X-ABLabel:NY Main
+item4.ADR:;;1005 W State Road 84 #415;Fort Lauderdale;FL;33315;US;1005 W St
+ ate Road 84 #415\nFort Lauderdale\, FL 33315\nUS
+item4.X-ABLabel:Florida
+item5.ADR:;;14 Penn Plaza\, Suite 1310;New York;NY;10122;US;14 Penn Plaza\,
+  Suite 1310\nNew York\, NY 10122\nUS
+item5.X-ABLabel:New York City
+item6.ADR:;;900 Wheeler Road\, Suite 270;Hauppauge;NY;11788;US;900 Wheeler 
+ Road\, Suite 270\nHauppauge\, NY 11788\nUS
+item6.X-ABLabel:Long Island-NY
+ORG:Go2Closing.com
+TITLE:Attorney at Law
+URL;TYPE=WORK:www.Go2Closing.com
+PHOTO:https://lh3.googleusercontent.com/contacts/AG6tpzGWPV4kB68_CtKBbTGgJF
+ yiEQ3WAqloQO-lGA2b7YwklNSZiEag
+CATEGORIES:myContacts
+END:VCARD
